@@ -5,10 +5,12 @@ Welcome to the HalfBoard-HalfGame wiki!
 ### Parts
 + Currently required elements:
   + a physical copy of the games basic element (cards, mini-figures, tokens)
+  + a physical/virtual version of the atlas
   + A TV or projector to display the map on
   + A Operating system to run the map software on (Rpi or Cellphone)
 ### Assembly
   + The map would have to be loaded
+  + the atlas would have to be setup or at least reviewed to pick the encounter
   + game elements would have to be organized
   + players would have to reassemble their characters if they were not stored
 ### New Players
@@ -32,4 +34,8 @@ Welcome to the HalfBoard-HalfGame wiki!
   - loot positions
 + ideally there would tools to aide in this, or you would start with an auto-generated map and tune it to your custom needs.
 
-## Character creation 
+## Top level mechanics
+  + The idea is prevent paralysis by analyis by limiting the number of things that can be done on any given turn. This is accomplished by limiting the number of active abilities a player can use per turn
+  + The enemies should play themselves. This is accomplished by giving enemies a simple flow chart that they follow while also varying the flow chart to prevent the next move from being predictable.
+  + The objective of an encounter should never be  to kill all the enemies. If the goal is to steal a thing, and the thing can be stolen without killing any enemies then party should be focused on stealing the thing. Experience, loot, and the mission should be completely independent of few, or many enemies you kill.
+  + 
