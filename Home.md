@@ -38,4 +38,5 @@ Welcome to the HalfBoard-HalfGame wiki!
   + The idea is prevent paralysis by analyis by limiting the number of things that can be done on any given turn. This is accomplished by limiting the number of active abilities a player can use per turn
   + The enemies should play themselves. This is accomplished by giving enemies a simple flow chart that they follow while also varying the flow chart to prevent the next move from being predictable.
   + The objective of an encounter should never be  to kill all the enemies. If the goal is to steal a thing, and the thing can be stolen without killing any enemies then party should be focused on stealing the thing. Experience, loot, and the mission should be completely independent of few, or many enemies you kill.
+  + Experience is given for working together and making progress on your goals.
   + 
