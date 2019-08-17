@@ -39,4 +39,8 @@ Welcome to the HalfBoard-HalfGame wiki!
   + The enemies should play themselves. This is accomplished by giving enemies a simple flow chart that they follow while also varying the flow chart to prevent the next move from being predictable.
   + The objective of an encounter should never be  to kill all the enemies. If the goal is to steal a thing, and the thing can be stolen without killing any enemies then party should be focused on stealing the thing. Experience, loot, and the mission should be completely independent of few, or many enemies you kill.
   + Experience is given for working together and making progress on your goals.
-  + 
+  + Experience is spent on the skill tree to get stronger and unlock new abilities
+  + Downtime actions are used to improve the player and the town.
+  + A player should always be 'checked in to combat'. This is achieved through the use of the downed state.
+  + Gear creep should be kept to a minimum by using the players attributes to determine ability effectiveness, not properties in the gear.
+  + A player story progresses at the rate of the player. This is achieved by using companions to drive quests.
