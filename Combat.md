@@ -1,8 +1,8 @@
-### Player area
+# Player area
 ## Principles
   + The idea is to keep the player area as straight forward as possible
 
-## AP (Action Point) deck
+### AP (Action Point) deck
   + The AP deck is comprised of a number of cards based on the players attributes, equipment, and boons or debuffs
 # Normal AP [AP]
   + A normal AP card has 1 (at most 2) icons indicating an action point. All actions basically cost 1 action point
