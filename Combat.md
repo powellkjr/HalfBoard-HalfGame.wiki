@@ -16,3 +16,8 @@
 # Debuff [dAP]
   + These are generally added from special abilities. They are generally worse than [AP] and may have any number of conditions or just not helpful attributes
 
+## Downed state
+  + When a player has no more ap left they gain the debuff 'downed' the downed state allows the player to draw initiative to act as AP, draw some cards from lost to discard, regain some hp, or call for help which lets another player move towards you.
+  + the idea being you are never too far from being back in the fight even if it will only be for a few turns. 
+  + once all the players are in the down state, the mission is lost.
+  + there are several different downed states that include different abilities.  Which one you start with depends on your story during character creation.
