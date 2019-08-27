@@ -8,7 +8,7 @@ Welcome to the HalfBoard-HalfGame wiki!
   + a physical/virtual version of the atlas
   + A TV or projector to display the map on
   + A Operating system to run the map software on (Rpi or Cellphone)
-  + A physical or digital version of the "The book of Destiny"
+  + A physical or digital version of the "The Timeline Act [N]"
 
 ### Assembly
   + The map would have to be loaded
@@ -26,7 +26,7 @@ Welcome to the HalfBoard-HalfGame wiki!
   - effective level
   - effective difficulty 
   - effective loot level 
-  - theme (for enemeies)
+  - theme (for enemies)
   - tileset (for map)
 + If doing a custom campaign you would need to provide all of the above and
   - any linking for scripted events
@@ -46,5 +46,5 @@ Welcome to the HalfBoard-HalfGame wiki!
   + A player should always be 'checked in to combat'. This is achieved through the use of the downed state.
   + Gear creep should be kept to a minimum by using the players attributes to determine ability effectiveness, not properties in the gear.
   + A player story progresses at the rate of the player. This is achieved by using companions to drive quests.
-  + The book of destiny is the choose your own adventure book that has the long text for missions and outcomes.
+  + The Timeline is the choose your own adventure book that has the long text for missions and outcomes. It is divided into Act1, Act2, Act3Red, Act3Blue
   + Failure is always an option. Either nothing changes and you can retry the objective later (remove the objective from the active scenario and make it available if the mission is restarted) or failure affects the book of destiny and content becomes permanently  added or removed.
