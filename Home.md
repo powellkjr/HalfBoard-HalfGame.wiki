@@ -47,4 +47,4 @@ Welcome to the HalfBoard-HalfGame wiki!
   + Gear creep should be kept to a minimum by using the players attributes to determine ability effectiveness, not properties in the gear.
   + A player story progresses at the rate of the player. This is achieved by using companions to drive quests.
   + The book of destiny is the choose your own adventure book that has the long text for missions and outcomes.
-  
+  + Failure is always an option. Either nothing changes and you can retry the objective later (remove the objective from the active scenario and make it available if the mission is restarted) or failure affects the book of destiny and content becomes permanently  added or removed.
