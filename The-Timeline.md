@@ -11,3 +11,6 @@
   + Some times after meeting certain objectives you will see a card that says "Having [met objective] when you return to town [something has changed] ... Story continues on page [18]". These generally result in major changes to the town like adding or improving new shops and structures, or starting a decision point. 
 ## Decision points
   + These are points in the story where the timeline must choose a path. For example if a church and  school are burning, you can only save one, the other must be lost. In this case the one you save will affect available items, and mission that follow, the other items or missions may be lost forever, or moved to another act.
+
+## Optimizing for maximized outcome
+  +The idea would be for several generic missions to have the same outcome. This cuts down on the number of outcome pages to be written and also allows for aspects of generic missions to change by [Act]. For example in Act1 when you stumble across the monsters in the field and you choose to attack them [Page 14] or hurry past [Page 23] the outcomes may be minor. But [Page 14] and [Page 23] in Act2 may be completely different.
