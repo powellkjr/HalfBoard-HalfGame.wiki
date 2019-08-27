@@ -8,6 +8,8 @@ Welcome to the HalfBoard-HalfGame wiki!
   + a physical/virtual version of the atlas
   + A TV or projector to display the map on
   + A Operating system to run the map software on (Rpi or Cellphone)
+  + A physical or digital version of the "The book of Destiny"
+
 ### Assembly
   + The map would have to be loaded
   + the atlas would have to be setup or at least reviewed to pick the encounter
@@ -44,3 +46,5 @@ Welcome to the HalfBoard-HalfGame wiki!
   + A player should always be 'checked in to combat'. This is achieved through the use of the downed state.
   + Gear creep should be kept to a minimum by using the players attributes to determine ability effectiveness, not properties in the gear.
   + A player story progresses at the rate of the player. This is achieved by using companions to drive quests.
+  + The book of destiny is the choose your own adventure book that has the long text for missions and outcomes.
+  
