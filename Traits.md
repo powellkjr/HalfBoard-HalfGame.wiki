@@ -1,6 +1,6 @@
-#Traits
+# Traits
 A Trait is a character point that serves 2 purposes. First it must serve a functional role in aiding with the resolution of a Story point (Scenario or Mission). This is accomplished by each story point having an explicit use for one or more Trait. The second is that is must serve some practical function in combat by providing 1 skill or 1 advantage in combat.
-##Traits in Missions
+## Traits in Missions
 An example of this for a Mission might be as follows. 
 During the walk out of town you encounter a merchant whose cart seems to be stuck in the mud. If you agree to help him free his cart he is prepared to pay you handsomely for your time. 
 Agree to help: Page 15
@@ -29,7 +29,7 @@ The objective of the scenario is to find the bandit with the key, and use the ke
 (5-) Summon a wondering monster.
 In this case the Pickpocket skills allow the scenario to advance to the next stage by allowing the key to be looted without the need to kill enemies to loot them. The Locksmith skill allows the scenario to advance to the next stage by allowing the door to be opened without the key.
 
-##Traits in Combat
+## Traits in Combat
 (Loremaster) Draw 1 initiative
 (11+) Gain Loremaster level advantages one your next attack
 (5-) Gain Loremaster Level disadvantages on your next attack
